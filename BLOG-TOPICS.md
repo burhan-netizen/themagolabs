@@ -21,7 +21,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 13 | how-to-raise-your-prices | how to raise prices as a contractor | Quotes | When, how much, what to say to existing clients | 2026-11-28 |
 | 14 | is-rated-people-worth-it | is rated people worth it | By country | UK; subscription, leads per job, the sum, alternatives | 2026-11-29 |
 | 15 | landscaping-marketing | landscaping marketing ideas | By trade | Seasonal offers, maintenance contracts, photos, Google | 2026-11-29 |
-| 16 | why-not-showing-on-google-maps | why is my business not showing on google maps | Websites and Google | Verification, categories, proximity, suspensions, fixes | todo |
+| 16 | why-not-showing-on-google-maps | why is my business not showing on google maps | Websites and Google | Verification, categories, proximity, suspensions, fixes | 2026-11-29 |
 | 17 | how-to-get-repeat-customers | how to get repeat customers | Getting work | Follow ups, maintenance reminders, past customer lists | todo |
 | 18 | variations-and-scope-creep | how to handle scope creep as a contractor | Getting paid | Written variations, pricing changes, conversations | todo |
 | 19 | plumbing-marketing | how to get more plumbing customers | By trade | Emergency searches, speed, reviews, service pages | todo |

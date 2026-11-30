@@ -23,7 +23,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 15 | landscaping-marketing | landscaping marketing ideas | By trade | Seasonal offers, maintenance contracts, photos, Google | 2026-11-29 |
 | 16 | why-not-showing-on-google-maps | why is my business not showing on google maps | Websites and Google | Verification, categories, proximity, suspensions, fixes | 2026-11-29 |
 | 17 | how-to-get-repeat-customers | how to get repeat customers | Getting work | Follow ups, maintenance reminders, past customer lists | 2026-11-30 |
-| 18 | variations-and-scope-creep | how to handle scope creep as a contractor | Getting paid | Written variations, pricing changes, conversations | todo |
+| 18 | variations-and-scope-creep | how to handle scope creep as a contractor | Getting paid | Written variations, pricing changes, conversations | 2026-11-30 |
 | 19 | plumbing-marketing | how to get more plumbing customers | By trade | Emergency searches, speed, reviews, service pages | todo |
 | 20 | is-airtasker-worth-it-for-tradies | is airtasker worth it for tradies | By country | Australia; commission, job types, when it helps | todo |
 | 21 | missed-calls-cost-contractors | missed calls cost contractors jobs | Getting work | Speed to lead, call answering, callbacks, texting back | todo |

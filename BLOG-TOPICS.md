@@ -27,7 +27,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 19 | plumbing-marketing | how to get more plumbing customers | By trade | Emergency searches, speed, reviews, service pages | 2026-11-30 |
 | 20 | is-airtasker-worth-it-for-tradies | is airtasker worth it for tradies | By country | Australia; commission, job types, when it helps | 2026-12-01 |
 | 21 | missed-calls-contractors | missed calls cost contractors jobs | Getting work | Speed to lead, call answering, callbacks, texting back | 2026-12-01 |
-| 22 | how-long-does-seo-take | how long does seo take for a small business | Websites and Google | Realistic timelines, what speeds it up, what to measure | todo |
+| 22 | how-long-does-seo-take | how long does seo take for a small business | Websites and Google | Realistic timelines, what speeds it up, what to measure | 2026-12-01 |
 | 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | todo |
 | 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | todo |
 | 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | todo |

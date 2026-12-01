@@ -26,7 +26,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 18 | variations-and-scope-creep | how to handle scope creep as a contractor | Getting paid | Written variations, pricing changes, conversations | 2026-11-30 |
 | 19 | plumbing-marketing | how to get more plumbing customers | By trade | Emergency searches, speed, reviews, service pages | 2026-11-30 |
 | 20 | is-airtasker-worth-it-for-tradies | is airtasker worth it for tradies | By country | Australia; commission, job types, when it helps | 2026-12-01 |
-| 21 | missed-calls-cost-contractors | missed calls cost contractors jobs | Getting work | Speed to lead, call answering, callbacks, texting back | todo |
+| 21 | missed-calls-contractors | missed calls cost contractors jobs | Getting work | Speed to lead, call answering, callbacks, texting back | 2026-12-01 |
 | 22 | how-long-does-seo-take | how long does seo take for a small business | Websites and Google | Realistic timelines, what speeds it up, what to measure | todo |
 | 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | todo |
 | 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | todo |
@@ -69,3 +69,5 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 61 | capability-statement-for-contractors | capability statement for contractors | Getting work | What to include, a layout to copy, when commercial buyers ask | todo |
 | 62 | is-trustedpros-worth-it | is trustedpros worth it | By country | Canada; flat monthly membership vs pay per lead, the sum, alternatives | todo |
 | 63 | building-permit-leads | how to use building permits to find leads | Getting work | Searching council permit records, spotting builders and owners with work coming, what to say | todo |
+| 64 | ai-receptionist-for-contractors | is an ai receptionist worth it for contractors | Running the business | What it handles well, what customers dislike, trial and measure booked jobs | todo |
+| 65 | after-hours-calls-contractors | should contractors answer calls after hours | Running the business | Emergency vs routine work, call out fees, boundaries, voicemail and text scripts | todo |

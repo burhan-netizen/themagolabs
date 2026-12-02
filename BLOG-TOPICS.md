@@ -30,7 +30,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 22 | how-long-does-seo-take | how long does seo take for a small business | Websites and Google | Realistic timelines, what speeds it up, what to measure | 2026-12-01 |
 | 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | 2026-12-02 |
 | 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | todo |
-| 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | todo |
+| 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | 2026-12-02 |
 | 26 | is-yelp-worth-it-for-contractors | is yelp advertising worth it for contractors | Leads and ads | USA; free profile vs ads, reviews, the cost per job sum | todo |
 | 27 | how-to-find-subcontractors | how to find good subcontractors | Running the business | Where to look, vetting, agreements, keeping good ones | todo |
 | 28 | hvac-marketing | hvac marketing ideas | By trade | Maintenance plans, seasonal peaks, LSA, reviews | todo |
@@ -72,3 +72,5 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 64 | ai-receptionist-for-contractors | is an ai receptionist worth it for contractors | Running the business | What it handles well, what customers dislike, trial and measure booked jobs | todo |
 | 65 | after-hours-calls-contractors | should contractors answer calls after hours | Running the business | Emergency vs routine work, call out fees, boundaries, voicemail and text scripts | todo |
 | 66 | landlord-work-for-contractors | how to get work from letting agents and property managers | Getting work | Rental compliance checks, trades lists, fast reports and photos, reminder systems | todo |
+| 67 | domestic-reverse-charge-for-builders | domestic reverse charge vat for builders | By country | UK; when it applies, end users, invoice wording, common mistakes | todo |
+| 68 | invoice-payment-terms-for-contractors | best invoice payment terms for contractors | Getting paid | Due on completion vs 7, 14 or 30 days, homeowners vs commercial, wording to copy | todo |

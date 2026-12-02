@@ -1,0 +1,108 @@
+{
+ "path": "/guides/contractor-invoice/",
+ "group": "work",
+ "kicker": "Getting paid",
+ "date": "2026-12-02",
+ "card": "Exactly what to put on a contractor invoice in 2026: the details every invoice needs, the tax rules in the USA, UK, Canada, Australia and New Zealand, a sample layout and messages to send it with.",
+ "title": "What to Include on a Contractor Invoice in 2026",
+ "desc": "What to include on a contractor invoice in 2026: the must have details, tax rules in the USA, UK, Canada, Australia and NZ, a sample layout and terms.",
+ "blocks": [
+  {
+   "type": "hero",
+   "h1": "What to include on a contractor invoice, *so it gets paid first time.*",
+   "eyebrow": "Guide / December 2026",
+   "lede": "A contractor invoice should include your business name and contact details, a unique invoice number, the date, the customer's name and the job address, a clear description of the work, the amounts with any tax shown, what has already been paid, the balance due, the due date and how to pay. Add your tax number where your country requires it. Miss any of these and the customer has a reason to wait.",
+   "ticks": [
+    "The 12 details every contractor invoice needs",
+    "Tax invoice rules for the USA, UK, Canada, Australia and New Zealand",
+    "A sample invoice with real sums, plus messages to send it with"
+   ]
+  },
+  {
+   "type": "guide",
+   "html": "<h2 id=\"short-answer\">What should be included on a contractor invoice?</h2><p>An invoice has one job: make it easy for the customer to say “yes, that is right” and pay. Every contractor invoice should include these 12 details:</p><ol><li><strong>The word “Invoice”</strong> (or “Tax invoice” where your tax rules call for it).</li><li><strong>Your business name, address, phone and email,</strong> exactly as registered.</li><li><strong>Your tax or registration number</strong> where required: VAT number, ABN, GST or HST number, and your licence number (license in the USA) if your trade is licensed.</li><li><strong>A unique invoice number</strong> that follows on from the last one.</li><li><strong>The invoice date</strong> and the date the work was done or finished.</li><li><strong>The customer's name and billing address,</strong> plus the job address if it is different.</li><li><strong>The quote or job reference,</strong> so it matches what they agreed to.</li><li><strong>A clear description of the work,</strong> broken into labour (labor in the USA), materials and any approved extras.</li><li><strong>The amounts:</strong> subtotal, tax rate and tax amount, and the total.</li><li><strong>Payments already received,</strong> such as the deposit, and the balance now due.</li><li><strong>The due date and payment terms,</strong> written as a date, not just “net 14”.</li><li><strong>How to pay:</strong> a payment link, bank details or card options, right on the invoice.</li></ol><p>Watch three gaps in particular: a vague description (“work as discussed”), a missing deposit line, and no clear way to pay. Each one gives the customer a reason to put the invoice aside and ask a question later.</p>\n\n<h2 id=\"tax-rules-by-country\">What are the invoice rules in each country?</h2><p>Tax offices set what a valid invoice must show once you are registered for sales tax, GST or VAT. Here is a summary of the official rules we checked in 2026. Always confirm with your accountant, because your setup may add more.</p><table><thead><tr><th>Country</th><th>What the tax office asks for</th></tr></thead><tbody><tr><td>USA</td><td>No single federal invoice format. Sales tax on labour and materials depends on your state, and some states treat contractors as the end buyer of materials. Some states require your licence number on contracts, bids and adverts, so many contractors print it on invoices too.</td></tr><tr><td>UK</td><td>If you are VAT registered, a full VAT invoice needs a unique sequential number, invoice date, time of supply, your name, address and VAT number, the customer's name and address, a description, quantity, unit price, VAT rate, amount before VAT and total VAT (HMRC VAT manual VATREC5010).</td></tr><tr><td>Canada</td><td>Under the GST/HST input tax credit rules, invoices of $100 or more need your GST or HST registration number and the tax charged (or a statement that it is included). Invoices of $500 or more also need the customer's name, the payment terms and a description of each item.</td></tr><tr><td>Australia</td><td>A tax invoice must show that it is a tax invoice, your identity and ABN, the date, a description with quantity and price, the GST amount (or “Total price includes GST” when GST is exactly one eleventh) and how much of each sale is taxable. Sales of $1,000 or more also need the buyer's identity or ABN (ATO, updated September 2026).</td></tr><tr><td>New Zealand</td><td>Since the 2023 changes, “taxable supply information” replaces tax invoices. Over $200, show your name and GST number, the date, a description and the GST amounts. Over $1,000, add the buyer's name and one identifier, such as an address, phone, email or NZBN, when the buyer is GST registered (Inland Revenue).</td></tr></tbody></table><p>In Australia and New Zealand, a GST registered customer can ask for a tax invoice or taxable supply information, and you must provide it within 28 days. The ATO rule does not apply to sales of $82.50 or less including GST, and the Inland Revenue rule covers supplies over $200.</p><p><em>This guide is general information, not legal or financial advice.</em></p>\n\n<h2 id=\"uk-reverse-charge\">Do UK builders need reverse charge wording on invoices?</h2><p>Sometimes. If you are VAT registered and invoice another VAT registered contractor for building work reported under the Construction Industry Scheme (CIS), the VAT domestic reverse charge usually applies. HMRC's technical guide says the invoice must show all the normal VAT invoice details, a note that the reverse charge applies, and the VAT amount or rate, but you do not add the VAT to the total you charge.</p><p>HMRC gives example wording such as “Reverse charge: Customer to pay the VAT to HMRC” or “S55A VATA 94 applies”. It does not apply when you work for a homeowner, because a private customer is not VAT registered. If you work for main contractors, check every invoice template before you send it, and ask your accountant if you are not sure which customers count as end users. A wrong VAT line means the invoice has to be cancelled and issued again, which delays your payment.</p>\n\n<h2 id=\"sample-invoice\">What does a good contractor invoice look like?</h2><p>Here is a sample layout for a bathroom job, with made up numbers to show the sums. Swap in your own figures and tax rate.</p><table><thead><tr><th>Line</th><th>Detail</th><th>Amount</th></tr></thead><tbody><tr><td>Invoice</td><td>INV 1047, dated 2 December 2026, Quote Q 0912</td><td></td></tr><tr><td>Customer</td><td>J. Customer, 14 Example Road (job and billing address)</td><td></td></tr><tr><td>Labour</td><td>Remove old suite, first fix plumbing, tiling, fit new suite: 6 days</td><td>4,200.00</td></tr><tr><td>Materials</td><td>Tiles, adhesive, pipework and fittings as per quote</td><td>1,850.00</td></tr><tr><td>Approved extra</td><td>Heated towel rail, agreed by text on 24 November</td><td>350.00</td></tr><tr><td>Subtotal</td><td></td><td>6,400.00</td></tr><tr><td>Tax at 10%</td><td>Use your own rate (GST, VAT, HST or sales tax)</td><td>640.00</td></tr><tr><td>Total</td><td></td><td>7,040.00</td></tr><tr><td>Less deposit</td><td>Received 10 November</td><td>minus 2,000.00</td></tr><tr><td><strong>Balance due</strong></td><td>Due by 9 December 2026. Pay by link or bank transfer below</td><td><strong>5,040.00</strong></td></tr></tbody></table><p>Notice three things. The extra is listed with the date it was agreed, so nobody is surprised. The deposit is taken off, so the customer sees exactly what is left. And the due date is a real date. If you priced the job well, these lines will match your quote almost word for word. Our guide on <a href=\"/guides/how-to-write-a-quote/\">how to write a quote for a job</a> shows how to set the quote up so the invoice is easy to write later.</p>\n\n<h2 id=\"payment-terms\">What payment terms should a contractor put on an invoice?</h2><p>For homeowners, short terms work best. Many trades use “due on completion” or 7 days. For builders, property managers and commercial clients, 14 to 30 days is common, and big contracts often set the terms for you. Whatever you choose, agree it in the quote first. An invoice is the wrong place to announce new terms.</p><p>Write terms the customer cannot misread:</p><p><em>“Payment is due by [date], 7 days from the date of this invoice. Please use the invoice number [INV number] as your reference. Pay online here: [link], or by bank transfer to [account name and details].”</em></p><p>Late fees and interest are worth stating only if they are in your agreed terms and allowed where you work. In the UK, businesses can claim statutory interest of 8% plus the Bank of England base rate on late business to business payments, which does not cover homeowners. Other places have their own rules, so check before you add a late fee line. For the full approach to terms and reminders, read <a href=\"/guides/how-to-get-paid-on-time/\">how to get paid on time</a>.</p>\n\n<h2 id=\"common-mistakes\">What are the most common invoice mistakes trades make?</h2><ul><li><strong>Vague descriptions.</strong> “Plumbing work, $3,000” invites questions. Say what you did and where.</li><li><strong>Invoicing late.</strong> Sending invoices at the end of the week or month adds days before anyone even looks at them.</li><li><strong>Forgetting extras.</strong> Approved variations left off the invoice are rarely added later. Our guide on <a href=\"/guides/variations-and-scope-creep/\">handling scope creep</a> covers getting them agreed in writing.</li><li><strong>Not showing the deposit.</strong> The customer pays the wrong amount, or thinks they have been charged twice.</li><li><strong>Repeating or skipping invoice numbers.</strong> It confuses your records and your accountant's, and a tax office may ask why.</li><li><strong>No way to pay.</strong> Bank details in a separate email, or a cheque (check in the USA) only option, slows everything.</li><li><strong>Wrong tax line.</strong> Charging GST or VAT when you are not registered, or missing your registration number when you are.</li><li><strong>Sending a PDF with no message.</strong> A short, friendly note gets opened and paid faster than a bare attachment.</li></ul>\n\n<h2 id=\"how-to-send\">How should you send a contractor invoice?</h2><p>Send it the day the job or stage finishes, ideally before you leave site. Invoicing apps and accounting software let you create the invoice on your phone, add a payment link and send it by text and email at once. A payment link in the message itself means the customer can pay in a minute, while they still remember the job.</p><p>Messages you can copy:</p><p><strong>Sending the invoice (text):</strong> “Hi [name], thanks for having us. Your invoice for [job] is here: [link]. The balance of [amount] is due by [date]. Any questions, just reply to this message.”</p><p><strong>Sending the invoice (email subject):</strong> “Invoice [number] for [job] at [address], due [date]”</p><p><strong>Friendly reminder, the day it is due:</strong> “Hi [name], a quick reminder that invoice [number] for [job] is due today. You can pay here: [link]. Thanks!”</p><p><strong>Asking for a review at the same time:</strong> once they have paid, a short thank you text with your review link is the perfect moment. See <a href=\"/guides/how-to-get-google-reviews/\">how to get Google reviews</a> for the wording.</p>\n\n<h2 id=\"final-invoice-extras\">What should go on a final invoice for a bigger job?</h2><p>On jobs paid in stages, the final invoice should show the full contract value, every stage payment received, every approved variation and the balance left. This one page should let the customer, and you, see the whole job at a glance.</p><p>Add anything else the customer needs to close the job: warranty details, certificates or compliance documents your trade must issue, and care instructions. In the USA, final payments on larger jobs often go with lien waivers, and the rules for those vary by state, so check what applies before you send one. A tidy final invoice also makes it easier to ask for the next job and for referrals. Our guide on <a href=\"/guides/contractor-cash-flow/\">cash flow for contractors</a> shows how stage invoices keep money coming in while the work runs.</p>"
+  },
+  {
+   "type": "list",
+   "eyebrow": "Do this now",
+   "title": "Your checklist.",
+   "lede": "",
+   "items": [
+    "Use one invoice template with your business name, contact details and tax or licence numbers",
+    "Number every invoice in sequence and never reuse a number",
+    "Match the invoice to the quote reference and list approved extras with the date agreed",
+    "Show the tax rate and amount, or the right reverse charge note for UK CIS work",
+    "Take off the deposit and stage payments so the balance due is clear",
+    "Write the due date as a real date, not just net 14 or net 30",
+    "Put a payment link or bank details on the invoice itself",
+    "Send it the day the work finishes, with a short friendly message"
+   ]
+  },
+  {
+   "type": "faq",
+   "eyebrow": "Quick answers",
+   "title": "Common questions.",
+   "lede": "",
+   "items": [
+    {
+     "q": "What should be included on a contractor invoice?",
+     "a": "Your business name and contact details, any tax or licence numbers, a unique invoice number, the date, the customer's name and job address, a clear description of the work, the subtotal, tax and total, payments received, the balance due, the due date and how to pay."
+    },
+    {
+     "q": "Is a quote the same as an invoice?",
+     "a": "No. A quote is the price you offer before the work, and the customer accepts it. An invoice asks for payment for work done or a stage reached. A good invoice refers to the quote so the two match."
+    },
+    {
+     "q": "Do I need to show tax on my invoice if I am not registered?",
+     "a": "No, and you should not charge it. If you are not registered for GST, VAT or HST, leave the tax line off. Once you register, the tax office rules in your country decide what the invoice must show, so ask your accountant."
+    },
+    {
+     "q": "What is a good invoice due date for contractors?",
+     "a": "For homeowners, on completion or within 7 days is common. For builders and commercial clients, 14 to 30 days is typical, or whatever the contract says. Agree it in the quote first and write it on the invoice as a real date."
+    },
+    {
+     "q": "Can I charge a late fee on an invoice?",
+     "a": "Only if it was in the terms the customer agreed to and the law where you work allows it. In the UK, businesses can claim statutory interest of 8% plus the Bank of England base rate on late business to business payments, but not from homeowners."
+    },
+    {
+     "q": "How do I number my invoices?",
+     "a": "Use a simple sequence that never repeats, such as INV 1001, INV 1002 and so on. Invoicing software does this for you. Avoid restarting the numbers each year unless your accountant suggests a format."
+    }
+   ]
+  },
+  {
+   "type": "links",
+   "eyebrow": "Keep reading",
+   "title": "More guides.",
+   "lede": "",
+   "items": [
+    {
+     "href": "/guides/how-to-get-paid-on-time/",
+     "title": "How to get paid on time: set it up before the job starts.",
+     "text": ""
+    },
+    {
+     "href": "/guides/contractor-cash-flow/",
+     "title": "Cash flow tips for contractors that stop the money gap.",
+     "text": ""
+    },
+    {
+     "href": "/guides/how-to-write-a-quote/",
+     "title": "How to write a quote for a job that wins the work.",
+     "text": ""
+    },
+    {
+     "href": "/guides/variations-and-scope-creep/",
+     "title": "How to handle scope creep, and get paid for every extra.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Your turn",
+   "title": "Send us your Instagram. We will show you your website.",
+   "text": "Within 48 hours you get a working preview of your new site, free and with no strings."
+  }
+ ]
+}

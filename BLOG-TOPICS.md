@@ -29,7 +29,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 21 | missed-calls-contractors | missed calls cost contractors jobs | Getting work | Speed to lead, call answering, callbacks, texting back | 2026-12-01 |
 | 22 | how-long-does-seo-take | how long does seo take for a small business | Websites and Google | Realistic timelines, what speeds it up, what to measure | 2026-12-01 |
 | 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | 2026-12-02 |
-| 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | todo |
+| 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | 2026-12-02 |
 | 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | 2026-12-02 |
 | 26 | is-yelp-worth-it-for-contractors | is yelp advertising worth it for contractors | Leads and ads | USA; free profile vs ads, reviews, the cost per job sum | todo |
 | 27 | how-to-find-subcontractors | how to find good subcontractors | Running the business | Where to look, vetting, agreements, keeping good ones | todo |

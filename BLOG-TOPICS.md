@@ -28,7 +28,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 20 | is-airtasker-worth-it-for-tradies | is airtasker worth it for tradies | By country | Australia; commission, job types, when it helps | 2026-12-01 |
 | 21 | missed-calls-contractors | missed calls cost contractors jobs | Getting work | Speed to lead, call answering, callbacks, texting back | 2026-12-01 |
 | 22 | how-long-does-seo-take | how long does seo take for a small business | Websites and Google | Realistic timelines, what speeds it up, what to measure | 2026-12-01 |
-| 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | todo |
+| 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | 2026-12-02 |
 | 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | todo |
 | 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | todo |
 | 26 | is-yelp-worth-it-for-contractors | is yelp advertising worth it for contractors | Leads and ads | USA; free profile vs ads, reviews, the cost per job sum | todo |
@@ -71,3 +71,4 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 63 | building-permit-leads | how to use building permits to find leads | Getting work | Searching council permit records, spotting builders and owners with work coming, what to say | todo |
 | 64 | ai-receptionist-for-contractors | is an ai receptionist worth it for contractors | Running the business | What it handles well, what customers dislike, trial and measure booked jobs | todo |
 | 65 | after-hours-calls-contractors | should contractors answer calls after hours | Running the business | Emergency vs routine work, call out fees, boundaries, voicemail and text scripts | todo |
+| 66 | landlord-work-for-contractors | how to get work from letting agents and property managers | Getting work | Rental compliance checks, trades lists, fast reports and photos, reminder systems | todo |

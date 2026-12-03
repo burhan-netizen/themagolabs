@@ -33,7 +33,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | 2026-12-02 |
 | 26 | is-yelp-worth-it-for-contractors | is yelp advertising worth it for contractors | Leads and ads | USA; free profile vs ads, reviews, the cost per job sum | 2026-12-03 |
 | 27 | how-to-find-subcontractors | how to find good subcontractors | Running the business | Where to look, vetting, agreements, keeping good ones | 2026-12-03 |
-| 28 | hvac-marketing | hvac marketing ideas | By trade | Maintenance plans, seasonal peaks, LSA, reviews | todo |
+| 28 | hvac-marketing | hvac marketing ideas | By trade | Maintenance plans, seasonal peaks, LSA, reviews | 2026-12-03 |
 | 29 | instagram-for-contractors | instagram for contractors | Websites and Google | What to post, before and after, reels, linking to your site | todo |
 | 30 | how-to-handle-difficult-customers | how to deal with difficult customers | Running the business | Setting expectations, scripts, when to walk away | todo |
 | 31 | is-builderscrack-worth-it | is builderscrack worth it | By country | New Zealand; how it charges, the sum, alternatives | todo |

@@ -31,7 +31,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 23 | electrician-marketing | electrician marketing ideas | By trade | EV chargers, solar, safety checks, Google, builders | 2026-12-02 |
 | 24 | how-to-quote-a-painting-job | how to quote a painting job | By trade | Measuring, rates, prep, a worked example | 2026-12-02 |
 | 25 | contractor-invoice | what to include on a contractor invoice | Getting paid | Required details, payment terms, layout, sending fast | 2026-12-02 |
-| 26 | is-yelp-worth-it-for-contractors | is yelp advertising worth it for contractors | Leads and ads | USA; free profile vs ads, reviews, the cost per job sum | todo |
+| 26 | is-yelp-worth-it-for-contractors | is yelp advertising worth it for contractors | Leads and ads | USA; free profile vs ads, reviews, the cost per job sum | 2026-12-03 |
 | 27 | how-to-find-subcontractors | how to find good subcontractors | Running the business | Where to look, vetting, agreements, keeping good ones | todo |
 | 28 | hvac-marketing | hvac marketing ideas | By trade | Maintenance plans, seasonal peaks, LSA, reviews | todo |
 | 29 | instagram-for-contractors | instagram for contractors | Websites and Google | What to post, before and after, reels, linking to your site | todo |

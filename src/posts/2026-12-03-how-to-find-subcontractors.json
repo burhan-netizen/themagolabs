@@ -1,0 +1,108 @@
+{
+ "path": "/guides/how-to-find-subcontractors/",
+ "group": "work",
+ "kicker": "Running the business",
+ "date": "2026-12-03",
+ "card": "Where good subcontractors come from, the checks to run before the first job, questions and texts to copy, a simple scorecard, and how to keep the good ones coming back.",
+ "title": "How to Find Good Subcontractors and Keep Them",
+ "desc": "How to find good subcontractors in 2026: where to look, what to check before the first job, questions to ask, a trial job plan and how to keep the good ones.",
+ "blocks": [
+  {
+   "type": "hero",
+   "h1": "How to find good subcontractors, *and keep them on your side.*",
+   "eyebrow": "Guide / December 2026",
+   "lede": "The best way to find good subcontractors is to ask people who already watch them work: your suppliers, other trades, builders and inspectors. Then check their licence and insurance, give them one small paid job as a trial, and pay them on time when they pass. Good subs are busy, so you win them by being the contractor who is organised and pays fast, not by offering the lowest rate.",
+   "ticks": [
+    "Six places good subcontractors actually come from, and what to ask at each",
+    "The checks to run before the first job, by country, plus questions and texts to copy",
+    "A trial job plan, a scorecard, the margin sum, and how to keep good subs loyal"
+   ]
+  },
+  {
+   "type": "guide",
+   "html": "<h2 id=\"short-answer\">How do you find good subcontractors?</h2><p>You find good subcontractors through people who have already seen them work, then you prove it yourself on a small job. That is the honest short answer, and it is what owners say again and again on Reddit and trade forums when someone asks the question. Word of mouth from other contractors, suppliers and builders beats any directory, because a recommendation tells you how someone behaves on a real site, not how good their profile looks.</p><p>The process we suggest has five steps:</p><ol><li><strong>Ask the people who see subs every day:</strong> suppliers, other trades, builders, inspectors and property managers.</li><li><strong>Check the basics before anything else:</strong> licence or registration, insurance, tax details and a few references you actually call.</li><li><strong>Meet them on a site</strong>, ideally one they are working on now, and ask the questions further down this page.</li><li><strong>Give them one small paid job</strong> as a trial, with a written scope and a clear finish date.</li><li><strong>Score the job honestly</strong>, pay on time, and book them again if they passed.</li></ol><p>Step four is the one people skip. They find someone who sounds good, put them on a big job, and learn the hard way. A small trial costs you little and tells you nearly everything.</p>\n\n<h2 id=\"where-to-look\">Where do contractors find reliable subcontractors?</h2><table><thead><tr><th>Where to look</th><th>Why it works</th><th>What to ask</th></tr></thead><tbody><tr><td>Trade suppliers and merchants</td><td>Counter staff know who buys steadily, who pays their account and who is always busy</td><td>\"Who are the best [trade] you deal with, and who pays their bills?\"</td></tr><tr><td>Other contractors you trust</td><td>They have seen the sub on site, under pressure</td><td>\"Who do you use for [trade], and would you use them again tomorrow?\"</td></tr><tr><td>Builders and site supervisors</td><td>They book subs constantly and drop the unreliable ones fast</td><td>\"Who is on your list for [trade] that you rate?\"</td></tr><tr><td>Building inspectors</td><td>They see whose work passes first time</td><td>Ask casually after an inspection who does tidy work locally</td></tr><tr><td>Job sites in your area</td><td>Vans and signs show who is working now</td><td>Stop and chat; look at the work and the state of the site</td></tr><tr><td>Google, Facebook groups and trade directories</td><td>Useful for new areas where you know nobody</td><td>Read recent reviews, look at photos, then vet as normal</td></tr></tbody></table><p>A few tips from owners in forum threads are worth passing on. Ask a sub which other builders they work for, then ring those builders. Do not just take the cheapest of three prices. And when you are bidding work out of town, the local supply house is usually the fastest way to learn who is any good.</p><p>If you are on the other side of this and want builders to find you, our guide on <a href=\"/guides/how-to-get-work-from-builders/\">how to get work from builders</a> covers it from the subcontractor's view.</p>\n\n<h2 id=\"what-to-check\">What should you check before hiring a subcontractor?</h2><p>Run these checks before the first job, every time. Write them on one page and keep a copy for each sub.</p><ul><li><strong>Licence or registration</strong> for their trade, checked on the official register yourself, not taken from a photo they send.</li><li><strong>Insurance:</strong> public or general liability at a level that matches your contracts, plus workers compensation or employer's liability if they have staff. Ask for the certificate straight from their insurer or broker, and note the expiry date.</li><li><strong>Tax and business details:</strong> the forms your country needs (see the next section).</li><li><strong>Two or three references</strong> from recent jobs, ideally from contractors, and actually call them.</li><li><strong>Photos of similar work</strong>, plus a recent job you can drive past.</li><li><strong>Who will turn up.</strong> If the person you meet sends a crew, ask who leads it and whether they hold the licence.</li><li><strong>Their availability</strong> for the next eight weeks, so you know whether they can handle your workload or only fill gaps.</li></ul><p>On insurance, many contractors in the USA ask to be named as an additional insured on the sub's general liability policy, so the sub's cover responds first if something goes wrong on your job. Your own insurer or broker can tell you what your policy expects from subs. A certificate is only a snapshot, so check that it is still current before each new job, not once a year.</p>\n\n<h2 id=\"rules-by-country\">What paperwork do you need for subcontractors in each country?</h2><p>The rules differ by country. This is a quick overview from the official sources, not a full list, so check with your accountant before you rely on it.</p><table><thead><tr><th>Country</th><th>What to collect</th><th>What you may need to report</th></tr></thead><tbody><tr><td>USA</td><td>A signed W 9 form with their tax ID, a certificate of insurance, and their state licence number</td><td>Form 1099 NEC for payments to a non employee. Under the 2025 tax law, the reporting threshold rose from $600 to $2,000 for payments made from 2026, per IRS guidance</td></tr><tr><td>UK</td><td>Their UTR and National Insurance number or company details for the Construction Industry Scheme (CIS)</td><td>You must verify a new subcontractor with HMRC before you pay them. HMRC tells you whether to deduct 20%, 30% or nothing, and you file monthly CIS returns</td></tr><tr><td>Canada</td><td>Business name and address, plus their business number or SIN</td><td>If construction is more than half your business income, you report payments over $500 a year per subcontractor on a T5018 slip or listing</td></tr><tr><td>Australia</td><td>Their ABN (check it on ABN Lookup) and their state licence</td><td>Building and construction businesses report contractor payments on the taxable payments annual report (TPAR), usually due by 28 August</td></tr><tr><td>New Zealand</td><td>Their NZBN or IRD details, and their Licensed Building Practitioner number for restricted building work</td><td>Check the LBP public register; ask your accountant about any tax withholding that applies to your trade</td></tr></tbody></table><p>One more thing that matters everywhere: a subcontractor has to actually be independent. If you set their hours, supply all their tools and they only work for you, the tax office may treat them as an employee, whatever your paperwork says. If you are unsure, ask an accountant before you start, not after a letter arrives.</p><p><em>This guide is general information, not legal or financial advice.</em></p>\n\n<h2 id=\"questions-to-ask\">What questions should you ask a new subcontractor?</h2><p>Meet in person, on a site if you can. These questions tell you more than any profile:</p><ol><li>\"Which builders or contractors do you work for now, and can I call one?\"</li><li>\"Who from your team would be on my job, and who do I call if something changes?\"</li><li>\"How do you price variations? Do you put them in writing before you do the work?\"</li><li>\"What is your usual lead time right now, and how much notice do you need?\"</li><li>\"What do you need from me to finish on time? Materials on site, access, other trades out of the way?\"</li><li>\"How do you want to be paid, and what are your terms?\"</li><li>\"What happens if you find a problem halfway through a job?\"</li></ol><p>Listen for specific answers. A sub who says \"we text a photo and a price before doing any extra work\" has done this before. One who says \"we sort it out at the end\" will cause you arguments with your customer. Our guide to <a href=\"/guides/variations-and-scope-creep/\">handling scope creep</a> shows why that matters.</p><p><strong>A text to send after a good first chat:</strong></p><p><em>\"Hi [name], thanks for your time today. I have a small [type of work] job on [street] starting [date], about [days] days. Could you send me a price by [day], plus your insurance certificate and licence number? If it goes well I have steady work most months.\"</em></p><p><strong>A text to ask a reference:</strong></p><p><em>\"Hi [name], [sub's name] gave me your number as a reference. Would you use them again tomorrow? Anything I should know about how they work?\"</em> That second question often gets the honest answer.</p>\n\n<h2 id=\"trial-job\">How do you test a subcontractor before giving them big jobs?</h2><p>Give them one small, paid job with a clear finish line. A single bathroom, one deck, a set of downlights, one roof repair. Put the scope, price, start date and finish date in writing, even if it is a short email. Then score the job the day it finishes, while it is fresh:</p><table><thead><tr><th>Score 1 to 5</th><th>What you are checking</th></tr></thead><tbody><tr><td>Turned up when they said</td><td>Start time, every day, and texting if late</td></tr><tr><td>Quality</td><td>Would you show the work to your next customer?</td></tr><tr><td>Communication</td><td>Answered calls, flagged problems early, sent photos</td></tr><tr><td>Site and customer</td><td>Tidy site, polite with the homeowner, no talking about price</td></tr><tr><td>Paperwork</td><td>Invoice correct and on time, variations agreed in writing</td></tr></tbody></table><p>A sub who scores 4 or 5 on everything goes on your list. Anything below 3 on turning up or on the customer is usually a deal breaker, because those are the two things your customers judge you on.</p>\n\n<h2 id=\"the-sum\">How much margin should you add on subcontracted work?</h2><p>When you sub out part of a job, you still carry the risk, the coordination and the customer. So you add a margin on top of the sub's price. Here is a worked example with simple numbers:</p><ul><li>Tiler's price for a bathroom: <strong>$3,000</strong></li><li>Your margin for managing, checking and standing behind the work, say 15%: <strong>$450</strong></li><li>Price to your customer for the tiling: <strong>$3,450</strong></li></ul><p>If that tiler is reliable, your $450 is profit for a few phone calls and a site check. If they turn up two days late and you lose a day of your own crew waiting, that day can cost more than the $450. That is why a sub who is slightly dearer but always on time is often the cheaper choice. Your own margin depends on your market and the work, and our guide on <a href=\"/guides/how-to-price-a-job/\">how to price a job</a> walks through overheads and markup in more detail.</p>\n\n<h2 id=\"keep-good-subs\">How do you keep good subcontractors loyal?</h2><p>Good subs are booked out, and they choose who they work for. The contractors they stay loyal to tend to do the same few things:</p><ul><li><strong>Pay on time, every time.</strong> Subs in forum threads bring this up again and again when they talk about who they stay with. Agree terms up front and stick to them.</li><li><strong>Have the site ready.</strong> Materials there, access sorted, the previous trade finished. Nothing makes a good sub drop you faster than wasted trips.</li><li><strong>Give them a steady flow of work</strong> and a forecast of what is coming, so they can plan.</li><li><strong>Back them up with the customer</strong> when they are right, and fix problems with them in private.</li><li><strong>Keep the scope clear</strong>, in writing, so they are not doing unpaid extras.</li><li><strong>Refer work to them</strong> when you are too busy or it is not your kind of job. They usually return the favour.</li></ul><p>Also, keep a backup for every trade. Even the best sub gets sick, gets busy or moves on. Two names for each trade means one bad week does not stop your jobs.</p><p>Steady subs help you take on more work, and more work starts with being easy to find. If you want builders and homeowners to find you first, make sure your <a href=\"/guides/google-business-profile-checklist/\">Google Business Profile</a> is complete and shows the work you do.</p>"
+  },
+  {
+   "type": "list",
+   "eyebrow": "Do this now",
+   "title": "Your checklist.",
+   "lede": "",
+   "items": [
+    "Ask two suppliers and two trusted contractors for names in each trade you sub out",
+    "Check every licence on the official register yourself",
+    "Get an insurance certificate from the insurer or broker and note the expiry date",
+    "Collect the tax forms your country needs before the first payment",
+    "Call at least two references and ask if they would use the sub again tomorrow",
+    "Start with one small paid job with a written scope and finish date",
+    "Score the trial job the day it ends, and only book subs who pass",
+    "Pay on the agreed date and keep a backup sub for every trade"
+   ]
+  },
+  {
+   "type": "faq",
+   "eyebrow": "Quick answers",
+   "title": "Common questions.",
+   "lede": "",
+   "items": [
+    {
+     "q": "Where do general contractors find subcontractors?",
+     "a": "Mostly through word of mouth: suppliers, other contractors, builders and inspectors. Google, Facebook groups and trade directories help in a new area, but you still need to check licences, insurance and references."
+    },
+    {
+     "q": "What should I ask a subcontractor before hiring?",
+     "a": "Ask who they work for now, who will be on your job, how they price and agree variations, their current lead time, and their payment terms. Then call a reference and ask if they would use them again."
+    },
+    {
+     "q": "Do I need a contract with a subcontractor?",
+     "a": "It is wise to have one in writing for every job, even if it is short. It should cover the scope, price, dates, insurance, how variations are agreed and when you pay."
+    },
+    {
+     "q": "How much should a contractor mark up subcontractor work?",
+     "a": "There is no single figure. Contractors add a margin to cover coordination, checking the work and the risk of fixing problems. Work out your own from your overheads and what your market accepts."
+    },
+    {
+     "q": "How do I know if a subcontractor is really an employee?",
+     "a": "If you control their hours and methods, supply their tools and they only work for you, the tax office may see them as an employee. The tests differ by country, so check with an accountant."
+    },
+    {
+     "q": "Should I always pick the cheapest subcontractor?",
+     "a": "No. A sub who is late or does poor work costs you time, callbacks and customers. Compare prices, but weigh reliability and quality first."
+    }
+   ]
+  },
+  {
+   "type": "links",
+   "eyebrow": "Keep reading",
+   "title": "More guides.",
+   "lede": "",
+   "items": [
+    {
+     "href": "/guides/how-to-get-work-from-builders/",
+     "title": "How to get work from builders, and stay their first call.",
+     "text": ""
+    },
+    {
+     "href": "/guides/variations-and-scope-creep/",
+     "title": "How to handle scope creep, and get paid for every extra.",
+     "text": ""
+    },
+    {
+     "href": "/guides/how-to-price-a-job/",
+     "title": "How to price a construction job so it actually pays.",
+     "text": ""
+    },
+    {
+     "href": "/guides/how-to-get-paid-on-time/",
+     "title": "How to get paid on time: set it up before the job starts.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Your turn",
+   "title": "Send us your Instagram. We will show you your website.",
+   "text": "Within 48 hours you get a working preview of your new site, free and with no strings."
+  }
+ ]
+}

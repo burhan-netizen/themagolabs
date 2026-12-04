@@ -36,7 +36,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 28 | hvac-marketing | hvac marketing ideas | By trade | Maintenance plans, seasonal peaks, LSA, reviews | 2026-12-03 |
 | 29 | instagram-for-contractors | instagram for contractors | Websites and Google | What to post, before and after, reels, linking to your site | 2026-12-04 |
 | 30 | how-to-handle-difficult-customers | how to deal with difficult customers | Running the business | Setting expectations, scripts, when to walk away | 2026-12-04 |
-| 31 | is-builderscrack-worth-it | is builderscrack worth it | By country | New Zealand; how it charges, the sum, alternatives | todo |
+| 31 | is-builderscrack-worth-it | is builderscrack worth it | By country | New Zealand; how it charges, the sum, alternatives | 2026-12-04 |
 | 32 | how-to-get-referrals | how to get more referrals as a contractor | Getting work | Asking, timing, referral thank yous, partner trades | todo |
 | 33 | how-to-price-landscaping-jobs | how to price landscaping jobs | By trade | Hourly vs fixed, materials, machinery, examples | todo |
 | 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | todo |
@@ -74,3 +74,4 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 66 | landlord-work-for-contractors | how to get work from letting agents and property managers | Getting work | Rental compliance checks, trades lists, fast reports and photos, reminder systems | todo |
 | 67 | domestic-reverse-charge-for-builders | domestic reverse charge vat for builders | By country | UK; when it applies, end users, invoice wording, common mistakes | todo |
 | 68 | invoice-payment-terms-for-contractors | best invoice payment terms for contractors | Getting paid | Due on completion vs 7, 14 or 30 days, homeowners vs commercial, wording to copy | todo |
+| 69 | is-nocowboys-worth-it | is nocowboys worth it | By country | New Zealand; membership vs free listing, reviews, who it suits, alternatives | todo |

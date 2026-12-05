@@ -39,7 +39,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 31 | is-builderscrack-worth-it | is builderscrack worth it | By country | New Zealand; how it charges, the sum, alternatives | 2026-12-04 |
 | 32 | how-to-get-referrals | how to get more referrals as a contractor | Getting work | Asking, timing, referral thank yous, partner trades | 2026-12-05 |
 | 33 | how-to-price-landscaping-jobs | how to price landscaping jobs | By trade | Hourly vs fixed, materials, machinery, examples | 2026-12-05 |
-| 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | todo |
+| 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | 2026-12-05 |
 | 35 | wix-vs-custom-website | wix vs custom website for a contractor | Websites and Google | Honest trade offs, speed, SEO, ownership, cost over time | todo |
 | 36 | excavation-marketing | how to get more excavation work | By trade | Builders, councils, civil tenders, Google, machinery photos | todo |
 | 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | todo |
@@ -75,3 +75,5 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 67 | domestic-reverse-charge-for-builders | domestic reverse charge vat for builders | By country | UK; when it applies, end users, invoice wording, common mistakes | todo |
 | 68 | invoice-payment-terms-for-contractors | best invoice payment terms for contractors | Getting paid | Due on completion vs 7, 14 or 30 days, homeowners vs commercial, wording to copy | todo |
 | 69 | is-nocowboys-worth-it | is nocowboys worth it | By country | New Zealand; membership vs free listing, reviews, who it suits, alternatives | todo |
+| 70 | how-to-file-a-mechanics-lien | how to file a mechanics lien | Getting paid | USA; preliminary notices, deadlines, licensing, releasing the lien; general info only | todo |
+| 71 | security-of-payment-claim | how to make a payment claim under security of payment | By country | Australia; what a valid claim needs, time limits, adjudication basics; general info only | todo |

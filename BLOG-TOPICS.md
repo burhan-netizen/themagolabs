@@ -37,7 +37,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 29 | instagram-for-contractors | instagram for contractors | Websites and Google | What to post, before and after, reels, linking to your site | 2026-12-04 |
 | 30 | how-to-handle-difficult-customers | how to deal with difficult customers | Running the business | Setting expectations, scripts, when to walk away | 2026-12-04 |
 | 31 | is-builderscrack-worth-it | is builderscrack worth it | By country | New Zealand; how it charges, the sum, alternatives | 2026-12-04 |
-| 32 | how-to-get-referrals | how to get more referrals as a contractor | Getting work | Asking, timing, referral thank yous, partner trades | todo |
+| 32 | how-to-get-referrals | how to get more referrals as a contractor | Getting work | Asking, timing, referral thank yous, partner trades | 2026-12-05 |
 | 33 | how-to-price-landscaping-jobs | how to price landscaping jobs | By trade | Hourly vs fixed, materials, machinery, examples | todo |
 | 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | todo |
 | 35 | wix-vs-custom-website | wix vs custom website for a contractor | Websites and Google | Honest trade offs, speed, SEO, ownership, cost over time | todo |

@@ -40,7 +40,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 32 | how-to-get-referrals | how to get more referrals as a contractor | Getting work | Asking, timing, referral thank yous, partner trades | 2026-12-05 |
 | 33 | how-to-price-landscaping-jobs | how to price landscaping jobs | By trade | Hourly vs fixed, materials, machinery, examples | 2026-12-05 |
 | 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | 2026-12-05 |
-| 35 | wix-vs-custom-website | wix vs custom website for a contractor | Websites and Google | Honest trade offs, speed, SEO, ownership, cost over time | todo |
+| 35 | wix-vs-custom-website | wix vs custom website for a contractor | Websites and Google | Honest trade offs, speed, SEO, ownership, cost over time | 2026-12-06 |
 | 36 | excavation-marketing | how to get more excavation work | By trade | Builders, councils, civil tenders, Google, machinery photos | todo |
 | 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | todo |
 | 38 | is-nextdoor-good-for-contractors | is nextdoor good for contractors | Leads and ads | Free vs paid, recommendations, neighbourhood trust | todo |

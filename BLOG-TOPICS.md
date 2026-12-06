@@ -41,7 +41,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 33 | how-to-price-landscaping-jobs | how to price landscaping jobs | By trade | Hourly vs fixed, materials, machinery, examples | 2026-12-05 |
 | 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | 2026-12-05 |
 | 35 | wix-vs-custom-website | wix vs custom website for a contractor | Websites and Google | Honest trade offs, speed, SEO, ownership, cost over time | 2026-12-06 |
-| 36 | excavation-marketing | how to get more excavation work | By trade | Builders, councils, civil tenders, Google, machinery photos | todo |
+| 36 | excavation-marketing | how to get more excavation work | By trade | Builders, councils, civil tenders, Google, machinery photos | 2026-12-06 |
 | 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | todo |
 | 38 | is-nextdoor-good-for-contractors | is nextdoor good for contractors | Leads and ads | Free vs paid, recommendations, neighbourhood trust | todo |
 | 39 | painting-business-marketing | how to get more painting jobs | By trade | Interior winters, commercial repaints, photos, reviews | todo |
@@ -77,3 +77,4 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 69 | is-nocowboys-worth-it | is nocowboys worth it | By country | New Zealand; membership vs free listing, reviews, who it suits, alternatives | todo |
 | 70 | how-to-file-a-mechanics-lien | how to file a mechanics lien | Getting paid | USA; preliminary notices, deadlines, licensing, releasing the lien; general info only | todo |
 | 71 | security-of-payment-claim | how to make a payment claim under security of payment | By country | Australia; what a valid claim needs, time limits, adjudication basics; general info only | todo |
+| 72 | land-clearing-business-marketing | how to get land clearing jobs | By trade | Rural blocks, forestry mulching, builders and subdivisions, seasonal timing, photos | todo |

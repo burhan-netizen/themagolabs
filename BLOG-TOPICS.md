@@ -42,7 +42,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 34 | when-a-client-wont-pay | what to do when a client won't pay | Getting paid | Reminders, letters, liens or claims in general terms, advice | 2026-12-05 |
 | 35 | wix-vs-custom-website | wix vs custom website for a contractor | Websites and Google | Honest trade offs, speed, SEO, ownership, cost over time | 2026-12-06 |
 | 36 | excavation-marketing | how to get more excavation work | By trade | Builders, councils, civil tenders, Google, machinery photos | 2026-12-06 |
-| 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | todo |
+| 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | 2026-12-06 |
 | 38 | is-nextdoor-good-for-contractors | is nextdoor good for contractors | Leads and ads | Free vs paid, recommendations, neighbourhood trust | todo |
 | 39 | painting-business-marketing | how to get more painting jobs | By trade | Interior winters, commercial repaints, photos, reviews | todo |
 | 40 | uk-tradesman-get-more-work | how to get more work as a tradesman uk | By country | UK specific: Google, Checkatrade alternatives, local groups | todo |

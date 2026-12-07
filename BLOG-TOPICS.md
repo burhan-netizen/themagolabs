@@ -45,7 +45,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | 2026-12-06 |
 | 38 | is-nextdoor-good-for-contractors | is nextdoor good for contractors | Leads and ads | Free vs paid, recommendations, neighbourhood trust | 2026-12-07 |
 | 39 | painting-business-marketing | how to get more painting jobs | By trade | Interior winters, commercial repaints, photos, reviews | 2026-12-07 |
-| 40 | uk-tradesman-get-more-work | how to get more work as a tradesman uk | By country | UK specific: Google, Checkatrade alternatives, local groups | todo |
+| 40 | uk-tradesman-get-more-work | how to get more work as a tradesman uk | By country | UK specific: Google, Checkatrade alternatives, local groups | 2026-12-07 |
 | 41 | google-guaranteed-vs-screened | google guaranteed vs google screened | Leads and ads | What each badge means, who qualifies, does it matter | todo |
 | 42 | handyman-marketing | how to get handyman jobs | By trade | Small job pricing, minimums, repeat clients, Google | todo |
 | 43 | service-area-pages | service area pages for contractors | Websites and Google | Why each town page matters, what to write, avoiding thin pages | todo |
@@ -78,3 +78,4 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 70 | how-to-file-a-mechanics-lien | how to file a mechanics lien | Getting paid | USA; preliminary notices, deadlines, licensing, releasing the lien; general info only | todo |
 | 71 | security-of-payment-claim | how to make a payment claim under security of payment | By country | Australia; what a valid claim needs, time limits, adjudication basics; general info only | todo |
 | 72 | land-clearing-business-marketing | how to get land clearing jobs | By trade | Rural blocks, forestry mulching, builders and subdivisions, seasonal timing, photos | todo |
+| 73 | heat-pump-installer-leads | how to get heat pump installation leads | By trade | MCS certification, Boiler Upgrade Scheme demand, Google, landlords, partner trades | todo |

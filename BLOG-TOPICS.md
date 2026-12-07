@@ -44,7 +44,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 36 | excavation-marketing | how to get more excavation work | By trade | Builders, councils, civil tenders, Google, machinery photos | 2026-12-06 |
 | 37 | how-to-say-no-to-a-job | how to turn down a job politely | Running the business | Scripts, referrals onward, protecting reputation | 2026-12-06 |
 | 38 | is-nextdoor-good-for-contractors | is nextdoor good for contractors | Leads and ads | Free vs paid, recommendations, neighbourhood trust | 2026-12-07 |
-| 39 | painting-business-marketing | how to get more painting jobs | By trade | Interior winters, commercial repaints, photos, reviews | todo |
+| 39 | painting-business-marketing | how to get more painting jobs | By trade | Interior winters, commercial repaints, photos, reviews | 2026-12-07 |
 | 40 | uk-tradesman-get-more-work | how to get more work as a tradesman uk | By country | UK specific: Google, Checkatrade alternatives, local groups | todo |
 | 41 | google-guaranteed-vs-screened | google guaranteed vs google screened | Leads and ads | What each badge means, who qualifies, does it matter | todo |
 | 42 | handyman-marketing | how to get handyman jobs | By trade | Small job pricing, minimums, repeat clients, Google | todo |

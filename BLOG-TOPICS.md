@@ -48,7 +48,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 40 | uk-tradesman-get-more-work | how to get more work as a tradesman uk | By country | UK specific: Google, Checkatrade alternatives, local groups | 2026-12-07 |
 | 41 | google-guaranteed-vs-screened | google guaranteed vs google screened | Leads and ads | What each badge means, who qualifies, does it matter | 2026-12-08 |
 | 42 | handyman-marketing | how to get handyman jobs | By trade | Small job pricing, minimums, repeat clients, Google | 2026-12-08 |
-| 43 | service-area-pages | service area pages for contractors | Websites and Google | Why each town page matters, what to write, avoiding thin pages | todo |
+| 43 | service-area-pages | service area pages for contractors | Websites and Google | Why each town page matters, what to write, avoiding thin pages | 2026-12-08 |
 | 44 | how-to-hire-your-first-employee | hiring your first employee as a contractor | Running the business | When, costs to plan for, finding people; general info only | todo |
 | 45 | door-hangers-for-contractors | do door hangers work for contractors | Getting work | Neighbour marketing around jobs, what to print, tracking | todo |
 | 46 | tree-service-marketing | tree service marketing ideas | By trade | Storm work, safety trust signals, photos, Google | todo |
@@ -79,3 +79,4 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 71 | security-of-payment-claim | how to make a payment claim under security of payment | By country | Australia; what a valid claim needs, time limits, adjudication basics; general info only | todo |
 | 72 | land-clearing-business-marketing | how to get land clearing jobs | By trade | Rural blocks, forestry mulching, builders and subdivisions, seasonal timing, photos | todo |
 | 73 | heat-pump-installer-leads | how to get heat pump installation leads | By trade | MCS certification, Boiler Upgrade Scheme demand, Google, landlords, partner trades | todo |
+| 74 | project-pages-for-contractors | project pages for contractor websites | Websites and Google | Turning finished jobs into case study pages: photos, problem and fix, linking to service and town pages | todo |

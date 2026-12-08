@@ -46,7 +46,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 38 | is-nextdoor-good-for-contractors | is nextdoor good for contractors | Leads and ads | Free vs paid, recommendations, neighbourhood trust | 2026-12-07 |
 | 39 | painting-business-marketing | how to get more painting jobs | By trade | Interior winters, commercial repaints, photos, reviews | 2026-12-07 |
 | 40 | uk-tradesman-get-more-work | how to get more work as a tradesman uk | By country | UK specific: Google, Checkatrade alternatives, local groups | 2026-12-07 |
-| 41 | google-guaranteed-vs-screened | google guaranteed vs google screened | Leads and ads | What each badge means, who qualifies, does it matter | todo |
+| 41 | google-guaranteed-vs-screened | google guaranteed vs google screened | Leads and ads | What each badge means, who qualifies, does it matter | 2026-12-08 |
 | 42 | handyman-marketing | how to get handyman jobs | By trade | Small job pricing, minimums, repeat clients, Google | todo |
 | 43 | service-area-pages | service area pages for contractors | Websites and Google | Why each town page matters, what to write, avoiding thin pages | todo |
 | 44 | how-to-hire-your-first-employee | hiring your first employee as a contractor | Running the business | When, costs to plan for, finding people; general info only | todo |

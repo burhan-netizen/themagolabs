@@ -50,7 +50,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 42 | handyman-marketing | how to get handyman jobs | By trade | Small job pricing, minimums, repeat clients, Google | 2026-12-08 |
 | 43 | service-area-pages | service area pages for contractors | Websites and Google | Why each town page matters, what to write, avoiding thin pages | 2026-12-08 |
 | 44 | how-to-hire-your-first-employee | hiring your first employee as a contractor | Running the business | When, costs to plan for, finding people; general info only | 2026-12-09 |
-| 45 | door-hangers-for-contractors | do door hangers work for contractors | Getting work | Neighbour marketing around jobs, what to print, tracking | todo |
+| 45 | door-hangers-for-contractors | do door hangers work for contractors | Getting work | Neighbour marketing around jobs, what to print, tracking | 2026-12-09 |
 | 46 | tree-service-marketing | tree service marketing ideas | By trade | Storm work, safety trust signals, photos, Google | todo |
 | 47 | how-to-quote-electrical-work | how to quote electrical work | By trade | Labour units, materials, call out, a worked example | todo |
 | 48 | australia-get-more-work | how to get more work as a tradie | By country | Australia: Google, hipages alternatives, builders, winter | todo |
@@ -80,3 +80,10 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 72 | land-clearing-business-marketing | how to get land clearing jobs | By trade | Rural blocks, forestry mulching, builders and subdivisions, seasonal timing, photos | todo |
 | 73 | heat-pump-installer-leads | how to get heat pump installation leads | By trade | MCS certification, Boiler Upgrade Scheme demand, Google, landlords, partner trades | todo |
 | 74 | project-pages-for-contractors | project pages for contractor websites | Websites and Google | Turning finished jobs into case study pages: photos, problem and fix, linking to service and town pages | todo |
+| 75 | google-ads-for-contractors | are google ads worth it for contractors | Leads and ads | Search ads vs Local Services Ads, budgets, keywords to exclude, tracking calls to jobs | todo |
+| 76 | yard-signs-for-contractors | do yard signs work for contractors | Getting work | Job site signs, asking permission, what to print, local rules, tracking | todo |
+| 77 | how-much-deposit-should-a-contractor-take | how much deposit should a contractor ask for | Getting paid | Typical ranges, materials up front, local limits in general terms, wording to copy | todo |
+| 78 | is-mybuilder-worth-it | is mybuilder worth it | By country | UK; shortlist fees, which jobs suit it, the sum, alternatives | todo |
+| 79 | carpentry-business-marketing | how to get more carpentry work | By trade | Builders, kitchens and decks, portfolio photos, Google, repeat clients | todo |
+| 80 | google-business-profile-posts | google business profile posts for contractors | Websites and Google | What to post, how often, job photos, offers, what posts do and do not change | todo |
+| 81 | contractor-insurance-basics | what insurance does a contractor need | Running the business | Public liability, tools, vehicles, workers; general info only, by country | todo |

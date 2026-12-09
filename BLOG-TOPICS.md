@@ -49,7 +49,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 41 | google-guaranteed-vs-screened | google guaranteed vs google screened | Leads and ads | What each badge means, who qualifies, does it matter | 2026-12-08 |
 | 42 | handyman-marketing | how to get handyman jobs | By trade | Small job pricing, minimums, repeat clients, Google | 2026-12-08 |
 | 43 | service-area-pages | service area pages for contractors | Websites and Google | Why each town page matters, what to write, avoiding thin pages | 2026-12-08 |
-| 44 | how-to-hire-your-first-employee | hiring your first employee as a contractor | Running the business | When, costs to plan for, finding people; general info only | todo |
+| 44 | how-to-hire-your-first-employee | hiring your first employee as a contractor | Running the business | When, costs to plan for, finding people; general info only | 2026-12-09 |
 | 45 | door-hangers-for-contractors | do door hangers work for contractors | Getting work | Neighbour marketing around jobs, what to print, tracking | todo |
 | 46 | tree-service-marketing | tree service marketing ideas | By trade | Storm work, safety trust signals, photos, Google | todo |
 | 47 | how-to-quote-electrical-work | how to quote electrical work | By trade | Labour units, materials, call out, a worked example | todo |

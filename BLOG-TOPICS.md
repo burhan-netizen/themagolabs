@@ -53,7 +53,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 45 | door-hangers-for-contractors | do door hangers work for contractors | Getting work | Neighbour marketing around jobs, what to print, tracking | 2026-12-09 |
 | 46 | tree-service-marketing | tree service marketing ideas | By trade | Storm work, safety trust signals, photos, Google | 2026-12-09 |
 | 47 | how-to-quote-electrical-work | how to quote electrical work | By trade | Labour units, materials, call out, a worked example | todo |
-| 48 | australia-get-more-work | how to get more work as a tradie | By country | Australia: Google, hipages alternatives, builders, winter | todo |
+| 48 | australia-get-more-work | how to get more work as a tradie | By country | Australia: Google, hipages alternatives, builders, winter | 2026-12-10 |
 | 49 | job-management-software | job management software for small contractors | Running the business | What it should do, when you need it, choosing simply | todo |
 | 50 | before-and-after-photos | before and after photos for contractors | Getting work | How to shoot them on a phone, where to use them | todo |
 | 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | todo |

@@ -1,0 +1,108 @@
+{
+ "path": "/guides/how-to-quote-electrical-work/",
+ "group": "work",
+ "kicker": "By trade",
+ "date": "2026-12-10",
+ "card": "How to quote electrical work so every job pays: labour hours, materials markup, overhead, call out fees and exclusions, with a worked example, wording to copy and a checklist.",
+ "title": "How to Quote Electrical Work: 2026 Pricing Guide",
+ "desc": "How to quote electrical work in 2026: work out your hourly rate, count labour hours, mark up materials, add exclusions, with a worked example and scripts.",
+ "blocks": [
+  {
+   "type": "hero",
+   "h1": "How to quote electrical work *so every job makes money.*",
+   "eyebrow": "Guide / December 2026",
+   "lede": "To quote electrical work, count the labour hours for each task, multiply by an hourly rate that covers your pay, overhead and profit, add materials with a markup, then add permits, testing and a margin for surprises in old wiring. Write down exactly what is included and what is not. Quote a fixed price when the scope is clear, and time and materials when it is not.",
+   "ticks": [
+    "The sum to set an hourly rate that really covers your costs",
+    "A worked kitchen example from labour hours to final price",
+    "Exclusion wording, a quote message and a follow up text to copy"
+   ]
+  },
+  {
+   "type": "guide",
+   "html": "<h2 id=\"short-answer\">How do you quote electrical work?</h2><p>Every good electrical quote is built the same way, whether it is one socket (outlet in the USA) or a full rewire:</p><ol><li><strong>Get the scope right.</strong> Visit, or ask for photos of the panel or consumer unit, the room and the existing wiring.</li><li><strong>List every task</strong> and give each one a labour time.</li><li><strong>Add the hours</strong>, plus time for setup, travel, testing and cleanup.</li><li><strong>Multiply by your hourly rate.</strong> This must be a rate worked out from your own costs, not copied from a competitor.</li><li><strong>Price the materials</strong> from a current supplier quote and add a markup.</li><li><strong>Add permits, notification or certification fees</strong> and any waste or skip costs.</li><li><strong>Add a contingency</strong> for older properties, where surprises are common.</li><li><strong>Write what is included and what is not,</strong> then send it the same day if you can.</li></ol><p>The formula many electricians share on forums is simple: materials plus labour is the job cost, and job cost plus overhead plus profit is the price. The rest of this guide shows how to fill in each part.</p>\n\n<h2 id=\"hourly-rate\">How do you work out your electrician hourly rate?</h2><p>Your rate has to pay three things: you, the business and a profit. Start with a year:</p><ul><li><strong>What you want to pay yourself</strong> (and any staff wages, plus their on costs).</li><li><strong>Overhead:</strong> van, fuel, insurance, tools, test equipment calibration, phone, software, accountant, scheme or licence fees, advertising.</li><li><strong>Billable hours:</strong> the hours you actually charge for. Not 40 hours a week. Quoting, driving, buying parts, paperwork and holidays eat a big share. Working alone, the hours you can bill are often far fewer than the hours you work.</li></ul><p>Here is the sum with example numbers. Swap in your own:</p><table><thead><tr><th>Line</th><th>Example</th></tr></thead><tbody><tr><td>Pay for yourself</td><td>$70,000</td></tr><tr><td>Overhead for the year</td><td>$30,000</td></tr><tr><td>Billable hours</td><td>1,300</td></tr><tr><td>Cost per billable hour</td><td>$100,000 / 1,300 = $76.92</td></tr><tr><td>Rate for a 20% profit margin</td><td>$76.92 / 0.8 = $96.15, round to $96</td></tr></tbody></table><p>Note the difference between margin and markup. A 20% margin means dividing by 0.8, which is the same as a 25% markup on cost. Mixing the two up quietly eats your profit on every job. Our guide on <a href=\"/guides/how-to-price-a-job/\">how to price a job</a> goes deeper on this.</p>\n\n<h2 id=\"market-rates\">What do electricians charge per hour in 2026?</h2><p>Market rates are a sense check, not the way to set your price. If your sum comes out far below them, you are probably missing costs. If it comes out far above, make sure your quote shows why. Published figures from this year:</p><table><thead><tr><th>Country</th><th>Typical hourly rate</th><th>Call out or first hour</th><th>Source</th></tr></thead><tbody><tr><td>USA</td><td>$50 to $100 (apprentice $40 to $60, journeyperson $60 to $90, master $90 to $120)</td><td>$100 to $200 for the first hour</td><td>Angi, updated October 2026</td></tr><tr><td>UK</td><td>Around £45, up to £60 in London and the South East. Day rate around £335</td><td>Out of hours work around £80 to £110 an hour or more</td><td>MyBuilder, updated October 2026</td></tr><tr><td>Australia</td><td>$80 to $150, typically about $100 including GST</td><td>$50 to $150, typically about $110</td><td>What's The Damage, December 2026</td></tr></tbody></table><p>Rates vary a lot by city, licence level and type of work. Emergency and after hours work is usually charged well above these. Canada and New Zealand follow the same logic: work out your own cost per hour first, then compare with local cost guides.</p>\n\n<h2 id=\"labour-units\">How do you estimate labour hours for electrical jobs?</h2><p>Labour is where most quotes go wrong, because materials are easy to look up and time is not. There are two ways to get it right.</p><h3>Use labour units</h3><p>A labour unit is a standard time for one task: fitting a socket, pulling 100 feet or 30 metres of cable, mounting a light. Commercial estimators often use published manuals, such as the NECA Manual of Labor Units in the USA, as a starting point and adjust them for the site. Those manuals give the direct installation time only. They leave out things like cutting holes, fixture assembly and testing, so you add those yourself.</p><h3>Build your own times</h3><p>For residential and small commercial work, your own records beat any book. For the next month, note the real time each common task takes you: a socket on an existing circuit, a new circuit from the board, a downlight in an open ceiling, a downlight in a finished ceiling, a smoke alarm, a fan. After a few weeks you will have a price list built on your own speed.</p><p>Then add the time that never shows up in a task list:</p><ul><li>Setup, dust sheets and protecting floors.</li><li>Travel and a trip to the wholesaler (supply house in the USA).</li><li>Testing, certificates and paperwork.</li><li>Making good, or leaving holes for another trade, and cleanup.</li><li>Access: lofts, crawl spaces, high ceilings and finished walls all slow you down.</li></ul>\n\n<h2 id=\"worked-example\">Worked example: quoting a kitchen electrical job</h2><p>A homeowner wants 6 new sockets, 4 LED downlights and a new dedicated circuit for an appliance. The house is about 30 years old and the ceiling is finished. All the times below are example numbers. Use your own records.</p><table><thead><tr><th>Item</th><th>Sum</th><th>Amount</th></tr></thead><tbody><tr><td>6 sockets</td><td>6 x 0.75 hours</td><td>4.5 hours</td></tr><tr><td>4 downlights in a finished ceiling</td><td>4 x 0.75 hours</td><td>3 hours</td></tr><tr><td>New circuit and breaker</td><td>1 x 2 hours</td><td>2 hours</td></tr><tr><td>Setup, protection and cleanup</td><td></td><td>1 hour</td></tr><tr><td>Testing and paperwork</td><td></td><td>0.5 hours</td></tr><tr><td>Contingency for an older house</td><td>about 10%</td><td>1 hour</td></tr><tr><td><strong>Total labour</strong></td><td>12 hours x $96</td><td><strong>$1,152</strong></td></tr><tr><td>Materials at cost</td><td>supplier quote</td><td>$420</td></tr><tr><td>Materials with 25% markup</td><td>$420 x 1.25</td><td>$525</td></tr><tr><td>Permit or notification fee</td><td>passed on at cost</td><td>$120</td></tr><tr><td><strong>Quote</strong></td><td>$1,152 + $525 + $120</td><td><strong>$1,797, round to $1,795</strong></td></tr></tbody></table><p>Before you send it, check it against your gut and the market. Is $1,795 sensible for this job in your area? If it feels high, look at the scope again, not your rate. If the customer only needs the sockets this month, you can split the quote into options rather than cutting the price.</p>\n\n<h2 id=\"flat-rate-vs-time\">Should electricians quote a fixed price or time and materials?</h2><p>Both work. The trick is using each one where it fits.</p><table><thead><tr><th>Method</th><th>Use it for</th><th>Watch out for</th></tr></thead><tbody><tr><td>Fixed price (flat rate)</td><td>Clear jobs: sockets, lights, fans, EV chargers, board or panel changes, new circuits</td><td>Hidden faults. Price in a contingency and write exclusions.</td></tr><tr><td>Time and materials</td><td>Fault finding, old wiring you cannot see, jobs where the scope keeps changing</td><td>Customers dislike open ended bills. Give an estimate range and update them as you go.</td></tr><tr><td>Hybrid</td><td>A fixed price for the planned work, plus an hourly rate for anything found behind the walls</td><td>Agree the hourly rate in writing before you start.</td></tr></tbody></table><p>On electrician forums, owners who moved to fixed prices often say customers push back less and techs no longer have to argue about the clock. The common worry is the job that bites back: a board change that turns up shared neutrals, or new arc fault breakers that keep tripping on old circuits. Some electricians test a few circuits before pricing a board change. Others add a clear line that fixing existing faults is charged separately. Both are fair, as long as the customer knows before you start.</p>\n\n<h2 id=\"exclusions\">What should an electrical quote include?</h2><p>A clear quote wins more work and prevents arguments later. Include:</p><ul><li>Your business name, licence or registration number and insurance details.</li><li>The address and a short description of the job.</li><li>Each item of work in plain words, with quantities.</li><li>The price, and whether tax (GST or VAT) is included.</li><li>Testing and certification included.</li><li>Exclusions and assumptions.</li><li>How long the price is valid. Material prices move, so 14 to 30 days is common.</li><li>Payment terms and any deposit.</li></ul><p>Exclusion wording you can copy and adapt:</p><p><em>\"This price assumes the existing wiring and board are in safe working order. If we find faults in the existing installation, such as damaged cables, missing earths or shared neutrals, we will stop, show you and give you a price before doing any extra work. Plastering, painting and patching are not included unless listed above.\"</em></p><p>Our guide on <a href=\"/guides/how-to-write-a-quote/\">how to write a quote</a> has a full layout.</p>\n\n<h2 id=\"send-and-follow-up\">How do you send the quote and win the job?</h2><p>Speed matters. The electrician who sends a clear quote the same day often gets the job, even when they are not the cheapest. A short message to send with the quote:</p><p><em>\"Hi Jo, thanks for having me round today. Your quote for the kitchen is attached: 6 new sockets, 4 downlights and a new circuit for the oven, fully tested and certified, for $1,795 including tax. I can start on [date]. Just reply yes to book it in, or call me on [number] with any questions.\"</em></p><p>If you hear nothing, follow up after three days:</p><p><em>\"Hi Jo, just checking you got the quote for the kitchen. Happy to talk through any of it, or split it into stages if that helps. I'm booking [month] now.\"</em></p><p>If they still go quiet, see what to do when a <a href=\"/guides/customer-ghosted-after-quote/\">customer ghosts you after a quote</a>. And if you spend half your week driving to quote small jobs, read <a href=\"/guides/should-you-charge-for-quotes/\">should you charge for quotes</a>. Many electricians price small jobs from photos and only visit for bigger work.</p>\n\n<h2 id=\"more-work\">How do you get more electrical jobs to quote?</h2><p>Good quoting turns enquiries into jobs. You still need the enquiries. Most homeowners search Google for \"electrician near me\", look at the map results, read reviews and then check your website. A complete Google Business Profile, steady reviews and a website with one page per service (rewires, board upgrades, EV chargers, lighting, fault finding) bring in better jobs that are easier to quote. Our <a href=\"/guides/electrician-marketing/\">electrician marketing guide</a> covers the whole plan.</p>\n\n<p><em>This guide is general information, not legal or financial advice.</em></p>"
+  },
+  {
+   "type": "list",
+   "eyebrow": "Do this now",
+   "title": "Your checklist.",
+   "lede": "",
+   "items": [
+    "Work out your cost per billable hour from your pay, overhead and real billable hours",
+    "Set your hourly rate with a profit margin, and know the difference between margin and markup",
+    "Record your real time on common tasks for a month and build your own labour list",
+    "Price materials from a current supplier quote and add a markup",
+    "Add setup, travel, testing, certification and cleanup time to every quote",
+    "Add a contingency and clear exclusions for older properties",
+    "State what is included, tax, validity and payment terms on every quote",
+    "Send the quote the same day and follow up after three days"
+   ]
+  },
+  {
+   "type": "faq",
+   "eyebrow": "Quick answers",
+   "title": "Common questions.",
+   "lede": "",
+   "items": [
+    {
+     "q": "How do electricians calculate a quote?",
+     "a": "They count the labour hours for each task, multiply by an hourly rate that covers pay, overhead and profit, then add materials with a markup, permits or certification fees, and a contingency for unknowns."
+    },
+    {
+     "q": "What is a fair markup on electrical materials?",
+     "a": "There is no fixed rule. Electricians on trade forums report marking materials up by around 20% to 25%, to cover buying, collecting, storing and guaranteeing them. Whatever you choose, apply it consistently."
+    },
+    {
+     "q": "How much should an electrician charge per hour?",
+     "a": "Work it out from your own costs first. As a sense check, published 2026 guides put typical rates around $50 to $100 an hour in the USA, around £45 in the UK and $80 to $150 in Australia."
+    },
+    {
+     "q": "Should electricians charge a call out fee?",
+     "a": "Many do, especially for small and emergency jobs, because driving and parking cost real time. Say the fee clearly before you go, and say whether it includes the first hour of work."
+    },
+    {
+     "q": "Is it better to quote electrical work by the job or by the hour?",
+     "a": "Quote by the job when the scope is clear, and by the hour for fault finding or hidden wiring. A hybrid, with a fixed price plus an agreed hourly rate for surprises, suits many older homes."
+    },
+    {
+     "q": "How long should an electrical quote be valid for?",
+     "a": "Many electricians use 14 to 30 days, because material prices change. Write the date on the quote so both sides know where they stand."
+    }
+   ]
+  },
+  {
+   "type": "links",
+   "eyebrow": "Keep reading",
+   "title": "More guides.",
+   "lede": "",
+   "items": [
+    {
+     "href": "/guides/how-to-price-a-job/",
+     "title": "How to price a construction job so it actually pays.",
+     "text": ""
+    },
+    {
+     "href": "/guides/how-to-write-a-quote/",
+     "title": "How to write a quote for a job that wins the work.",
+     "text": ""
+    },
+    {
+     "href": "/guides/electrician-marketing/",
+     "title": "Electrician marketing ideas that bring in work, not just likes.",
+     "text": ""
+    },
+    {
+     "href": "/guides/should-you-charge-for-quotes/",
+     "title": "Should you charge for quotes?",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Your turn",
+   "title": "Send us your Instagram. We will show you your website.",
+   "text": "Within 48 hours you get a working preview of your new site, free and with no strings."
+  }
+ ]
+}

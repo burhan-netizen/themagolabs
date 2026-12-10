@@ -54,7 +54,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 46 | tree-service-marketing | tree service marketing ideas | By trade | Storm work, safety trust signals, photos, Google | 2026-12-09 |
 | 47 | how-to-quote-electrical-work | how to quote electrical work | By trade | Labour units, materials, call out, a worked example | 2026-12-10 |
 | 48 | australia-get-more-work | how to get more work as a tradie | By country | Australia: Google, hipages alternatives, builders, winter | 2026-12-10 |
-| 49 | job-management-software | job management software for small contractors | Running the business | What it should do, when you need it, choosing simply | todo |
+| 49 | job-management-software | job management software for small contractors | Running the business | What it should do, when you need it, choosing simply | 2026-12-10 |
 | 50 | before-and-after-photos | before and after photos for contractors | Getting work | How to shoot them on a phone, where to use them | todo |
 | 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | todo |
 | 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | todo |

@@ -57,7 +57,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 49 | job-management-software | job management software for small contractors | Running the business | What it should do, when you need it, choosing simply | 2026-12-10 |
 | 50 | before-and-after-photos | before and after photos for contractors | Getting work | How to shoot them on a phone, where to use them | 2026-12-11 |
 | 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | 2026-12-11 |
-| 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | todo |
+| 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | 2026-12-11 |
 | 53 | how-to-price-concrete-jobs | how to price concrete jobs | By trade | Per square metre or foot, prep, finishes, a worked example | todo |
 | 54 | vehicle-wraps-for-contractors | are vehicle wraps worth it for contractors | Getting work | Costs to expect, design that works, tracking calls | todo |
 | 55 | contractor-website-mistakes | contractor website mistakes | Websites and Google | The mistakes that cost calls: slow, no prices, no photos, hidden phone | todo |
@@ -88,3 +88,4 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 80 | google-business-profile-posts | google business profile posts for contractors | Websites and Google | What to post, how often, job photos, offers, what posts do and do not change | todo |
 | 81 | contractor-insurance-basics | what insurance does a contractor need | Running the business | Public liability, tools, vehicles, workers; general info only, by country | todo |
 | 82 | flat-rate-price-book | how to build a flat rate price book | Running the business | Turning your own job times into fixed prices, options, updating for material costs, when it suits | todo |
+| 83 | is-which-trusted-traders-worth-it | is which trusted traders worth it | By country | UK; assessment fee, monthly fee, notice period, what the endorsement does, the sum | todo |

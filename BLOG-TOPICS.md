@@ -56,7 +56,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 48 | australia-get-more-work | how to get more work as a tradie | By country | Australia: Google, hipages alternatives, builders, winter | 2026-12-10 |
 | 49 | job-management-software | job management software for small contractors | Running the business | What it should do, when you need it, choosing simply | 2026-12-10 |
 | 50 | before-and-after-photos | before and after photos for contractors | Getting work | How to shoot them on a phone, where to use them | 2026-12-11 |
-| 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | todo |
+| 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | 2026-12-11 |
 | 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | todo |
 | 53 | how-to-price-concrete-jobs | how to price concrete jobs | By trade | Per square metre or foot, prep, finishes, a worked example | todo |
 | 54 | vehicle-wraps-for-contractors | are vehicle wraps worth it for contractors | Getting work | Costs to expect, design that works, tracking calls | todo |

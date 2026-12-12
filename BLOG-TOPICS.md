@@ -60,7 +60,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | 2026-12-11 |
 | 53 | how-to-price-concrete-jobs | how to price concrete jobs | By trade | Per square metre or foot, prep, finishes, a worked example | 2026-12-12 |
 | 54 | vehicle-wraps-for-contractors | are vehicle wraps worth it for contractors | Getting work | Costs to expect, design that works, tracking calls | 2026-12-12 |
-| 55 | contractor-website-mistakes | contractor website mistakes | Websites and Google | The mistakes that cost calls: slow, no prices, no photos, hidden phone | todo |
+| 55 | contractor-website-mistakes | contractor website mistakes | Websites and Google | The mistakes that cost calls: slow, no prices, no photos, hidden phone | 2026-12-12 |
 | 56 | is-serviceseeking-worth-it | is serviceseeking worth it | By country | Australia; how it charges, the sum, alternatives | todo |
 | 57 | canada-contractor-get-more-clients | how to get more clients as a contractor in canada | By country | Canada: Google, HomeStars, builders, winter work | todo |
 | 58 | how-to-get-government-contracts | how to get government contracts as a small contractor | Getting work | Registrations, small tenders, subcontracting first | todo |

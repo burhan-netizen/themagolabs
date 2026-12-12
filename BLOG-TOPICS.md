@@ -58,7 +58,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 50 | before-and-after-photos | before and after photos for contractors | Getting work | How to shoot them on a phone, where to use them | 2026-12-11 |
 | 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | 2026-12-11 |
 | 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | 2026-12-11 |
-| 53 | how-to-price-concrete-jobs | how to price concrete jobs | By trade | Per square metre or foot, prep, finishes, a worked example | todo |
+| 53 | how-to-price-concrete-jobs | how to price concrete jobs | By trade | Per square metre or foot, prep, finishes, a worked example | 2026-12-12 |
 | 54 | vehicle-wraps-for-contractors | are vehicle wraps worth it for contractors | Getting work | Costs to expect, design that works, tracking calls | todo |
 | 55 | contractor-website-mistakes | contractor website mistakes | Websites and Google | The mistakes that cost calls: slow, no prices, no photos, hidden phone | todo |
 | 56 | is-serviceseeking-worth-it | is serviceseeking worth it | By country | Australia; how it charges, the sum, alternatives | todo |

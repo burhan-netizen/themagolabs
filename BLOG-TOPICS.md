@@ -59,7 +59,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 51 | pressure-washing-customers | how to get pressure washing customers | By trade | Residential vs commercial, recurring, Google, photos | 2026-12-11 |
 | 52 | is-trustatrader-worth-it | is trustatrader worth it | By country | UK; annual fee, area caps, the sum, alternatives | 2026-12-11 |
 | 53 | how-to-price-concrete-jobs | how to price concrete jobs | By trade | Per square metre or foot, prep, finishes, a worked example | 2026-12-12 |
-| 54 | vehicle-wraps-for-contractors | are vehicle wraps worth it for contractors | Getting work | Costs to expect, design that works, tracking calls | todo |
+| 54 | vehicle-wraps-for-contractors | are vehicle wraps worth it for contractors | Getting work | Costs to expect, design that works, tracking calls | 2026-12-12 |
 | 55 | contractor-website-mistakes | contractor website mistakes | Websites and Google | The mistakes that cost calls: slow, no prices, no photos, hidden phone | todo |
 | 56 | is-serviceseeking-worth-it | is serviceseeking worth it | By country | Australia; how it charges, the sum, alternatives | todo |
 | 57 | canada-contractor-get-more-clients | how to get more clients as a contractor in canada | By country | Canada: Google, HomeStars, builders, winter work | todo |
@@ -89,3 +89,10 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 81 | contractor-insurance-basics | what insurance does a contractor need | Running the business | Public liability, tools, vehicles, workers; general info only, by country | todo |
 | 82 | flat-rate-price-book | how to build a flat rate price book | Running the business | Turning your own job times into fixed prices, options, updating for material costs, when it suits | todo |
 | 83 | is-which-trusted-traders-worth-it | is which trusted traders worth it | By country | UK; assessment fee, monthly fee, notice period, what the endorsement does, the sum | todo |
+| 84 | is-thumbtack-worth-it | is thumbtack worth it for contractors | Leads and ads | USA; pay per lead pricing, which jobs suit it, the cost per job sum, alternatives | todo |
+| 85 | contractor-profit-margin | what is a good profit margin for a contractor | Running the business | Gross vs net margin, markup vs margin sums, typical ranges from sources, raising it | todo |
+| 86 | progress-payments-for-contractors | how to set up progress payments as a contractor | Getting paid | Stage payment schedules, milestones to bill on, wording to copy, larger jobs | todo |
+| 87 | google-business-profile-without-address | google business profile without a business address | Websites and Google | Service area businesses, hiding your home address, verification, ranking without a shopfront | todo |
+| 88 | bathroom-remodel-leads | how to get more bathroom remodeling leads | By trade | Design ideas photos, showroom partners, financing questions, Google, reviews | todo |
+| 89 | is-bark-worth-it | is bark.com worth it for tradesmen | By country | UK; credits per lead, response race, the sum, alternatives | todo |
+| 90 | how-to-quote-a-roofing-job | how to quote a roofing job | By trade | Measuring squares, materials, tear off, access, a worked example | todo |

@@ -63,7 +63,7 @@ Groups: Leads and ads · Quotes · Getting work · Getting paid · Websites and 
 | 55 | contractor-website-mistakes | contractor website mistakes | Websites and Google | The mistakes that cost calls: slow, no prices, no photos, hidden phone | 2026-12-12 |
 | 56 | is-serviceseeking-worth-it | is serviceseeking worth it | By country | Australia; how it charges, the sum, alternatives | 2026-12-13 |
 | 57 | canada-contractor-get-more-clients | how to get more clients as a contractor in canada | By country | Canada: Google, HomeStars, builders, winter work | todo |
-| 58 | how-to-get-government-contracts | how to get government contracts as a small contractor | Getting work | Registrations, small tenders, subcontracting first | todo |
+| 58 | how-to-get-government-contracts | how to get government contracts as a small contractor | Getting work | Registrations, small tenders, subcontracting first | 2026-12-13 |
 | 59 | chas-vs-safecontractor | chas vs safecontractor vs constructionline | By country | UK; what each checks, who asks for which, annual fees, picking one | todo |
 | 60 | contractor-retainage | what is retainage in construction | Getting paid | Retention or retainage explained, caps, getting it released, cash flow | todo |
 | 61 | capability-statement-for-contractors | capability statement for contractors | Getting work | What to include, a layout to copy, when commercial buyers ask | todo |
